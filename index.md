@@ -1,4 +1,4 @@
-# Hola, soy \[Gilberto]
+# Hola, soy Gilberto
 
 **Estudiante de ingeniería que construye circuitos, escribe código y resuelve problemas.** Aquí reúno los proyectos en los que estoy trabajando.
 
@@ -64,4 +64,4 @@ Ahora estoy practicando:
 - **GitHub:** [github.com/gilbertho502](https://github.com/gilbertho502)
 - **LinkedIn:** [linkedin.com/in/gilbertovicenteyoc](https://linkedin.com/in/gilbertovicenteyoc)
 
-*© 2026 \[Tu nombre\]*
+*© 2026 \[Gilberto\]*
