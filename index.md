@@ -61,7 +61,7 @@ Ahora estoy practicando:
 > ¿Tienes una idea o quieres trabajar conmigo? Escríbeme.
 
 - **Correo:** [tu-correo@ejemplo.com](mailto:tu-correo@ejemplo.com)
-- **GitHub:** [github.com/tu-usuario](https://github.com/gilbertho502)
-- **LinkedIn:** [linkedin.com/in/tu-usuario](https://linkedin.com/in/gilbertovicenteyoc)
+- **GitHub:** [github.com/gilbertho502](https://github.com/gilbertho502)
+- **LinkedIn:** [linkedin.com/in/gilbertovicenteyoc](https://linkedin.com/in/gilbertovicenteyoc)
 
 *© 2026 \[Tu nombre\]*
